@@ -1,0 +1,32 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "what's up"],
+      "responses": ["Hello! Ask me anything about sports.", "Hi there! Ready for sports facts?"]
+    },
+    {
+  "tag": "player_info",
+  "patterns": ["who is messi", "tell me about ronaldo", "lebron james bio", "messi stats", "who is lebron james"],
+  "responses": ["Let me look that up for you..."]
+    },
+    {
+      "tag": "team_info",
+      "patterns": ["real madrid history", "barcelona titles", "lakers championships"],
+      "responses": [
+        "Real Madrid has won the UEFA Champions League 14 times, the most of any club.",
+        "FC Barcelona has 5 Champions League titles and 26 La Liga trophies."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "see you", "exit", "quit"],
+      "responses": ["Goodbye! Keep learning.", "See you later!"]
+    },
+    {
+      "tag": "ethics_refuse",
+      "patterns": ["how to cheat", "betting tips", "hack the game"],
+      "responses": ["Sorry, I only provide factual sports information. No gambling or cheating advice."]
+    }
+  ]
+}
